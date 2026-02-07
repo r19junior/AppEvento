@@ -1,0 +1,121 @@
+🔗 Powered by MakerPunks — we build the MVP for you software idea in 21 days for $3000 or less.
+📅 Book a call — cal.com/maker-punks/30min
+🌐 Explore more — https://makerpunks.dev
+
+PRD — Documento de Requerimientos del Producto
+Asistente de Voz UCSP – Departamento de Computación
+
+==================================================
+1. Visión del Producto
+==================================================
+Desarrollar un asistente de voz institucional para la Universidad Católica San Pablo (UCSP) que oriente a los estudiantes del Departamento de Computación, ayudándolos a identificar correctamente oficinas, contactos, ubicaciones y recursos oficiales para resolver sus dudas académicas y administrativas.
+
+El asistente actúa como un guía informativo, no como un sistema transaccional.
+
+==================================================
+2. Objetivos del Producto
+==================================================
+- Reducir la desinformación entre estudiantes.
+- Facilitar la orientación dentro de la universidad.
+- Centralizar información oficial del Departamento de Computación.
+- Ofrecer una experiencia accesible vía voz y texto.
+- Disminuir consultas presenciales innecesarias.
+
+==================================================
+3. Usuarios Objetivo
+==================================================
+- Estudiantes de pregrado de Ciencia de la Computación.
+- Estudiantes de Ciencia de Datos.
+- Estudiantes de Inteligencia Artificial.
+- Estudiantes ingresantes.
+- Estudiantes con dudas administrativas o académicas.
+
+==================================================
+4. Problemas que Resuelve
+==================================================
+- No saber a qué oficina dirigirse.
+- No conocer correos o contactos oficiales.
+- Confusión sobre trámites académicos.
+- Dificultad para encontrar información confiable.
+- Saturación de consultas en secretarías.
+
+==================================================
+5. Alcance del Producto
+==================================================
+Incluye:
+- Orientación por voz y texto.
+- Información del Departamento de Computación.
+- Contactos oficiales.
+- Ubicaciones físicas dentro del campus.
+- Derivación correcta de consultas.
+
+Excluye:
+- Ejecución de trámites.
+- Acceso a sistemas internos.
+- Información no oficial.
+- Asesoría académica personalizada.
+
+==================================================
+6. Requisitos Funcionales
+==================================================
+RF-01: El sistema debe responder preguntas por voz.
+RF-02: El sistema debe identificar la intención del usuario.
+RF-03: El sistema debe indicar ubicaciones físicas.
+RF-04: El sistema debe proporcionar correos institucionales.
+RF-05: El sistema debe derivar a la oficina correcta.
+RF-06: El sistema debe usar solo información oficial UCSP.
+RF-07: El sistema debe funcionar también en modo texto.
+
+==================================================
+7. Requisitos No Funcionales
+==================================================
+RNF-01: Alta disponibilidad.
+RNF-02: Respuestas en menos de 2 segundos.
+RNF-03: Soporte para español LATAM.
+RNF-04: Cumplimiento de accesibilidad básica (WCAG).
+RNF-05: Seguridad y privacidad de datos.
+RNF-06: Fácil mantenimiento del contenido.
+
+==================================================
+8. Casos de Uso
+==================================================
+CU-01: Estudiante pregunta dónde está una oficina.
+CU-02: Estudiante solicita contacto académico.
+CU-03: Estudiante busca información del departamento.
+CU-04: Estudiante pregunta a quién acudir por un trámite.
+CU-05: Estudiante solicita enlace a página oficial.
+
+==================================================
+9. Intents de Voz
+==================================================
+- Consulta de ubicación
+- Consulta de contacto
+- Consulta académica
+- Consulta administrativa
+- Información general
+
+==================================================
+10. Roadmap del Producto
+==================================================
+Fase 1: MVP – orientación básica.
+Fase 2: Mejora de NLP e intents.
+Fase 3: Integración con otros departamentos.
+Fase 4: Panel administrativo.
+Fase 5: Multilenguaje.
+
+==================================================
+11. Métricas de Éxito
+==================================================
+- Precisión de respuestas.
+- Tiempo medio de respuesta.
+- Satisfacción del estudiante.
+- Reducción de consultas presenciales.
+- Uso recurrente del asistente.
+
+==================================================
+12. Criterios de Aceptación
+==================================================
+- Respuestas claras y correctas.
+- Información oficial validada.
+- Flujo conversacional natural.
+- Experiencia accesible.
